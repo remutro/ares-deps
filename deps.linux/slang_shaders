@@ -1,7 +1,7 @@
 slang_shaders_name='slang-shaders'
 slang_shaders_version='1.0'
 slang_shaders_url='https://github.com/libretro/slang-shaders.git'
-slang_shaders_hash='cef2de6123cccbf0393ed6071ffd6e4a8d092145'
+slang_shaders_hash='04d615b86b236e391a12306cb5feefc68d408e3c'
 
 ## Build Steps
 slang_shaders_setup() {

@@ -1,7 +1,7 @@
 sdl_name='SDL3'
-sdl_version='3.4.8'
+sdl_version='3.4.22'
 sdl_url='https://github.com/libsdl-org/SDL.git'
-sdl_hash='d9d5536704d585616d4db3c8ba3c4ff6fc2757e1'
+sdl_hash='4efb4a0d95e8187a77f2574d197e6843e483c5bf'
 SDLARGS=()
 
 ## Build Steps

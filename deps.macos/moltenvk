@@ -1,7 +1,7 @@
 moltenvk_name='MoltenVK'
-moltenvk_version='1.4.1'
+moltenvk_version='1.4.2'
 moltenvk_url='https://github.com/KhronosGroup/MoltenVK.git'
-moltenvk_hash='db445ff2042d9ce348c439ad8451112f354b8d2a'
+moltenvk_hash='db66022459ffb663aa2b50f6b018bc2e124f5edf'
 
 moltenvk_setup() {
   echo "[MoltenVK] cloning"
